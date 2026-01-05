@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "409091503000",
+    "project_id": "weather-app-husc",
+    "storage_bucket": "weather-app-husc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409091503000:android:a3de50783a8d89050531ed",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3LVZRAfXJjixc4Vzkd02n8Ht0VcaY-Yk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
